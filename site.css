@@ -1,0 +1,21 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+.hero_container {
+  width: 100%;
+  background: #a0f1bd;
+}
+.hero_container nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 42px 40px;
+  align-content: center;
+}
+
+.hero_container nav p {
+  width: 132px;
+  height: 15.12px;
+  color: #2e4f21;
+}

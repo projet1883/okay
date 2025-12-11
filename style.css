@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.hero_container {
+  width: 100%;
+  background: #a0f1bd;
+}
+
+.hero_container nav {
+  padding: 42px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero_container nav p {
+  color:  
+  font-weight: 500;
+}
+.hero_container nav div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero_container nav div a {
+  font-size: 12px;
+  font-weight: 500px;
+}
+
+.hero_container nav div a:nth-last-of-type(2) {
+  color: #2e4f21;
+}
+
+.hero_container nav div a:nth-last-of-type(1) {
+  background-color: #2e4f21;
+  color: white;
+  padding: 20px;
+  border-radius: 52px;
+}
+
+.hero_child {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 40px;
+}
+
+.hero_child_text div {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero_child_text div p:nth-last-of-type(1) {
+  font-size: 80px;
+  font-weight: normal;
+  letter-spacing: -8%;
+  line-height: 100%;
+  color: #2e4f21;
+}
+.hero_child_text div p:nth-last-of-type(2) {
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: 4.5%;
+  line-height: 110%;
+  color: #2e4f21;
+}
+.hero_child_text div button {
+  width: ;
+}
